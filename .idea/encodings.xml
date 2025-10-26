@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/first/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mybatis_day_02/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mybatis_day_03/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mybatis_day_03_mapper/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mybatis_day_04_annotation/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mybatis_day_05_dynamicSql/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mybatis_day_06_manyToMany/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mybatis_day_06_oneToMany/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mybatis_day_06_oneToOne/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mybatis_day_07_annotation/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mybatis_day_07_generator/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mybatis_day_07_lazyLoad/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mybatis_day_07_pagetest/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mybatis_day_day_04_annotation/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
